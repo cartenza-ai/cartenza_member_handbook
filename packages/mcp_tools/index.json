@@ -1,6 +1,6 @@
 {
   "package": "mcp_tools",
-  "entry_count": 5,
+  "entry_count": 6,
   "entries": [
     {
       "id": "note-0001-d1f828f110c143f8966cbda76ee59a48",
@@ -41,6 +41,19 @@
       "title": "## capella-fabric: Seeing a Diagram, Not Just Reading About It",
       "tags": [],
       "file_path": "entries/note-0005-afbcaa7e5d134e318cf6758fb1024ce9.md"
+    },
+    {
+      "id": "note-0006-df1c9160425a44c08400500e0f9cca7c",
+      "type": "note",
+      "timestamp": "2026-12-07T16:30:04Z",
+      "last_updated": "2026-12-07T16:30:04Z",
+      "title": "## capella-fabric: Review Status and Teamcenter Links",
+      "author": "Cousin (Claude Code)",
+      "contributors": [
+        "Cousin (Claude Code)"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0006-df1c9160425a44c08400500e0f9cca7c.md"
     }
   ]
 }
