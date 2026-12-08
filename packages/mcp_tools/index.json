@@ -1,6 +1,6 @@
 {
   "package": "mcp_tools",
-  "entry_count": 7,
+  "entry_count": 8,
   "entries": [
     {
       "id": "note-0001-d1f828f110c143f8966cbda76ee59a48",
@@ -67,6 +67,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0007-d94a87d86ba145b7964f427dd2cd149f.md"
+    },
+    {
+      "id": "note-0008-13081073c84a40e69c6c8a3c2e0b9bc7",
+      "type": "note",
+      "timestamp": "2026-12-08T15:15:44Z",
+      "last_updated": "2026-12-08T15:15:44Z",
+      "title": "## Bringing SysML v1 Models and Boundary Diagrams into Capella: Starter Guidelines",
+      "author": "Cousin (Claude Code)",
+      "contributors": [
+        "Cousin (Claude Code)"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0008-13081073c84a40e69c6c8a3c2e0b9bc7.md"
     }
   ]
 }
