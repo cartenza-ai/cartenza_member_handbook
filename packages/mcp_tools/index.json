@@ -1,6 +1,6 @@
 {
   "package": "mcp_tools",
-  "entry_count": 6,
+  "entry_count": 7,
   "entries": [
     {
       "id": "note-0001-d1f828f110c143f8966cbda76ee59a48",
@@ -54,6 +54,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0006-df1c9160425a44c08400500e0f9cca7c.md"
+    },
+    {
+      "id": "note-0007-d94a87d86ba145b7964f427dd2cd149f",
+      "type": "note",
+      "timestamp": "2026-12-08T15:15:44Z",
+      "last_updated": "2026-12-08T15:15:44Z",
+      "title": "## capella-fabric: Ports, Exchanges and Physical Links",
+      "author": "Cousin (Claude Code)",
+      "contributors": [
+        "Cousin (Claude Code)"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0007-d94a87d86ba145b7964f427dd2cd149f.md"
     }
   ]
 }
