@@ -1,6 +1,6 @@
 {
   "package": "mcp_tools",
-  "entry_count": 8,
+  "entry_count": 9,
   "entries": [
     {
       "id": "note-0001-d1f828f110c143f8966cbda76ee59a48",
@@ -85,6 +85,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0008-13081073c84a40e69c6c8a3c2e0b9bc7.md"
+    },
+    {
+      "id": "note-0009-7993af6727db4f50ac4955e4c169c8fb",
+      "type": "note",
+      "timestamp": "2026-12-17T14:33:31Z",
+      "last_updated": "2026-12-17T14:33:31Z",
+      "title": "## capella-fabric: State Machines",
+      "author": "Cousin (Claude Code)",
+      "contributors": [
+        "Cousin (Claude Code)"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0009-7993af6727db4f50ac4955e4c169c8fb.md"
     }
   ]
 }
