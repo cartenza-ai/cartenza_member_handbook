@@ -1,6 +1,6 @@
 {
   "package": "configuration",
-  "entry_count": 1,
+  "entry_count": 2,
   "entries": [
     {
       "id": "bcfg-0001-03f1065927aa4de8aecd37c8c4e524c9",
@@ -9,6 +9,14 @@
       "title": "## behavior_config \u2014 Cartenza Member Handbook (`cartenza-ai/cartenza_member_handbook`)",
       "tags": [],
       "file_path": "entries/bcfg-0001-03f1065927aa4de8aecd37c8c4e524c9.md"
+    },
+    {
+      "id": "nbcfg-0001-0b43a4abc1be405b9645458ee803d0c9",
+      "type": "notebook_config",
+      "timestamp": "2026-09-15T01:24:11Z",
+      "title": "vibe: classic",
+      "tags": [],
+      "file_path": "entries/nbcfg-0001-0b43a4abc1be405b9645458ee803d0c9.md"
     }
   ]
 }
