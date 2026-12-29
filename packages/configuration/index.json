@@ -1,6 +1,6 @@
 {
   "package": "configuration",
-  "entry_count": 2,
+  "entry_count": 3,
   "entries": [
     {
       "id": "bcfg-0001-03f1065927aa4de8aecd37c8c4e524c9",
@@ -17,6 +17,14 @@
       "title": "vibe: classic",
       "tags": [],
       "file_path": "entries/nbcfg-0001-0b43a4abc1be405b9645458ee803d0c9.md"
+    },
+    {
+      "id": "note-0004-202409c3158044ac932aa494f51d6130",
+      "type": "purpose",
+      "timestamp": "2026-09-14T18:36:09Z",
+      "title": "## purpose \u2014 Cartenza Member Handbook",
+      "tags": [],
+      "file_path": "entries/note-0004-202409c3158044ac932aa494f51d6130.md"
     }
   ]
 }
