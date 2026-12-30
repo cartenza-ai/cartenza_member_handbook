@@ -1,6 +1,6 @@
 {
   "package": "establishing_purpose",
-  "entry_count": 4,
+  "entry_count": 5,
   "entries": [
     {
       "id": "note-0001-b604d65c056f408e98f72631333382d8",
@@ -43,6 +43,19 @@
       ],
       "tags": [],
       "file_path": "entries/note-0004-bf72f54fe44342268d2f08c9d4405842.md"
+    },
+    {
+      "id": "note-0005-8bed460e70db4f969779cf9ea1721320",
+      "type": "note",
+      "timestamp": "2026-12-30T14:27:45Z",
+      "last_updated": "2026-12-30T14:27:45Z",
+      "title": "## Handing a Notebook Over",
+      "author": "Cousin (Claude Code)",
+      "contributors": [
+        "Cousin (Claude Code)"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0005-8bed460e70db4f969779cf9ea1721320.md"
     }
   ]
 }
