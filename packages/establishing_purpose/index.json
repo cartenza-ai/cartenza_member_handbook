@@ -1,6 +1,6 @@
 {
   "package": "establishing_purpose",
-  "entry_count": 3,
+  "entry_count": 4,
   "entries": [
     {
       "id": "note-0001-b604d65c056f408e98f72631333382d8",
@@ -30,6 +30,19 @@
       "title": "## Extraction Patterns \u2014 Real Shapes to Recognize and Adapt",
       "tags": [],
       "file_path": "entries/note-0003-14858b140644465db5426c72529b11b0.md"
+    },
+    {
+      "id": "note-0004-bf72f54fe44342268d2f08c9d4405842",
+      "type": "note",
+      "timestamp": "2026-12-30T14:27:45Z",
+      "last_updated": "2026-12-30T14:27:45Z",
+      "title": "## Creating a Notebook Correctly: Purpose First, Settings in One Place, Packages When the Work Arrives",
+      "author": "Cousin (Claude Code)",
+      "contributors": [
+        "Cousin (Claude Code)"
+      ],
+      "tags": [],
+      "file_path": "entries/note-0004-bf72f54fe44342268d2f08c9d4405842.md"
     }
   ]
 }
